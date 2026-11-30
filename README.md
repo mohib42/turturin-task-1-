@@ -1,4 +1,4 @@
-GitHub Repository: [PASTE YOUR GITHUB REPOSITORY URL HERE]
+GitHub Repository:  https://github.com/mohib42/turturin-task-1-/tree/main
 Spring Boot Cognitive Skills Assessment
 Topics: Framework, JPA, Annotation, Dependency Injection, IoC, JDBC and REST API
 
