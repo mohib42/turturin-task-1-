@@ -3,6 +3,8 @@ Spring Boot Cognitive Skills Assessment
 Topics: Framework, JPA, Annotation, Dependency Injection, IoC, JDBC and REST API
 
 This README contains the errors I found in the given codes and the fixes. I tried to explain the main reason for each error with corrected examples.
+
+
 Q1. Framework Basics (Main Class)
 Errors
 - SpringApplication is not imported.
@@ -21,6 +23,8 @@ public class DemoApplication {
     }
 }
 @SpringBootApplication combines configuration, auto-configuration and component scanning. SpringApplication.run() also needs the application class and can receive the command-line arguments.
+
+
 Q2. Annotation: Stereotypes
 Errors
 - OrderService is annotated with @Repository, but it is a service class. @Service is a more suitable stereotype.
